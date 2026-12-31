@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Back screen -->
+    <path
+        android:pathData="M54,46 h18 a8,8 0 0 1 8,8 v18 a8,8 0 0 1 -8,8 h-18 a8,8 0 0 1 -8,-8 v-18 a8,8 0 0 1 8,-8 z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:fillColor="#00000000" />
+    <!-- Front screen (occludes back screen to create the link) -->
+    <path
+        android:pathData="M36,28 h18 a8,8 0 0 1 8,8 v18 a8,8 0 0 1 -8,8 h-18 a8,8 0 0 1 -8,-8 v-18 a8,8 0 0 1 8,-8 z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:fillColor="#000000" />
+    <!-- Beam dot -->
+    <path
+        android:pathData="M45,45 m-3.5,0 a3.5,3.5 0 1 1 7,0 a3.5,3.5 0 1 1 -7,0"
+        android:fillColor="#FFFFFF" />
+</vector>

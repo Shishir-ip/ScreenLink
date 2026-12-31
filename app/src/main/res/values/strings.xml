@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScreenLink</string>
+    <string name="accessibility_desc">Allows ScreenLink to forward touches, gestures and text from the receiving device to this phone while you are casting your screen.</string>
+</resources>
